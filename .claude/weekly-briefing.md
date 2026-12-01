@@ -31,7 +31,7 @@ WHAT TO PRODUCE
 
 FORMAT (v2, used from No. 02 on — copy the latest blog/weekNN/index.html as the template)
 - Headline sentence; lead photo; the take (3-4 paragraphs: on the ground first, then behind the
-  logistics, then what I am doing about it) and an italic "Note on scope" line saying how many items
+  logistics, then what it means operationally, in the third person / impersonal voice, no first-person claims of actions or experiences) and an italic "Note on scope" line saying how many items
   passed verification and what was left out; a sidebar "This week at a glance"; the Korean summary.
 - Part A · On the ground — 3-5 logistics items (ports, rail, road/borders, customs, carriers), each
   with a photo, a 1-2 sentence summary and the source.
